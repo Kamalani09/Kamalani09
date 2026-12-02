@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Raja%20Kamalani&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Developer%20%7C%20RAG%20%7C%20Open%20Source&descAlignY=60&descSize=18" width="100%" alt="Header banner" />
+
 
 <br/>
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hey, I'm **Kamalani**
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hey, I'm **Kamalani Raja**
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Final-Year+CSE+Student+%7C+RGUKT+RK+Valley;Full-Stack+%26+AI%2FML+Developer;Building+RAG+Apps+%7C+LLMs+%7C+MERN+%7C+Python;Open-Source+Contributor+%7C+Merged+PR+in+Commune;SIH+2025+Shortlisted+%7C+Aadhya+Hackathon+Top+5;Open+to+Internships+and+Collaboration!" alt="Typing animation" />
 
@@ -321,15 +321,6 @@ focus      : RAG Systems · Web Apps · Open Source
 
 ---
 
-## 🕹️ Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kamalani09/Kamalani09/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kamalani09/Kamalani09/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kamalani09/Kamalani09/output/github-snake.svg">
-</picture>
-
----
 
 <div align="center">
 
