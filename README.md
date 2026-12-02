@@ -149,7 +149,7 @@ focus      : RAG Systems · Web Apps · Open Source
 | Project | Pull Request | Status | What I Built |
 |:---:|:---:|:---:|:---|
 | **Commune** | PR #431 | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Registration **password confirmation**, real-time validation, visibility controls and **automated tests** |
-| **TaskFlow** | PR #119 | ![Open](https://img.shields.io/badge/Open-2EA043?style=flat-square&logo=github&logoColor=white) | Reusable **React Pomodoro hook** with timestamp-based countdown, localStorage persistence and tests |
+| **TaskFlow** | PR #119 | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white)  | Reusable **React Pomodoro hook** with timestamp-based countdown, localStorage persistence and tests |
 | **100 Days 100 Web Projects** | PR #3318 | ![Open](https://img.shields.io/badge/Open-2EA043?style=flat-square&logo=github&logoColor=white) | Fixed **JavaScript clock** date/time rendering and runtime errors |
 
 </div>
