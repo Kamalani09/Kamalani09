@@ -148,9 +148,10 @@ focus      : RAG Systems · Web Apps · Open Source
 
 | Project | Pull Request | Status | What I Built |
 |:---:|:---:|:---:|:---|
-| **Commune** | PR #431 | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Registration **password confirmation**, real-time validation, visibility controls and **automated tests** |
-| **TaskFlow** | PR #119 | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white)  | Reusable **React Pomodoro hook** with timestamp-based countdown, localStorage persistence and tests |
-| **100 Days 100 Web Projects** | PR #3318 | ![Open](https://img.shields.io/badge/Open-2EA043?style=flat-square&logo=github&logoColor=white) | Fixed **JavaScript clock** date/time rendering and runtime errors |
+| **Commune** | [PR #431](https://github.com/Haseeb-MernStack/commune/pull/431) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Registration **password confirmation**, real-time validation, visibility controls and **automated tests** |
+| **TaskFlow** | [PR #119](https://github.com/KEX-03/taskflow/pull/119) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Implemented **Pomodoro Focus Timer**, cross-tab synchronization, persistent timer state, concurrency handling and **regression tests** |
+| **Fork Commit Merge** | [PR #821](https://github.com/fork-commit-merge/fork-commit-merge-web/pull/821) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Implemented **Confirm Password validation**, **Clerk SDK migration** and **automated regression tests** |
+| **100 Days Web Project** | [PR #3318](https://github.com/dhairyagothi/100_days_100_web_project/pull/3318) | ![Open](https://img.shields.io/badge/Open-238636?style=flat-square&logo=github&logoColor=white) | Fixed **Digital Clock** date and time functionality |
 
 </div>
 
