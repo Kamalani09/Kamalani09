@@ -6,7 +6,7 @@
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hey, I'm **Kamalani Raja**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Final-Year+CSE+Student+%7C+RGUKT+RK+Valley;Full-Stack+%26+AI%2FML+Developer;Building+RAG+Apps+%7C+LLMs+%7C+MERN+%7C+Python;Open-Source+Contributor+%7C+Merged+PR+in+Commune;SIH+2025+Shortlisted+%7C+Aadhya+Hackathon+Top+5;Open+to+Internships+and+Collaboration!" alt="Typing animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Final-Year+CSE+Student+%7C+RGUKT+RK+Valley;Full-Stack+%26+AI%2FML+Developer;Building+RAG+Apps+%7C+LLMs+%7C+MERN+%7C+Python;Active+Open-Source+Contributor;SIH+2025+Shortlisted+%7C+Aadhya+Hackathon+Top+5;Open+to+Internships+and+Collaboration!" alt="Typing animation" />
 
 <br/>
 
@@ -52,9 +52,9 @@
 
 <div align="center">
 
-| 🎯 SIH 2025 Shortlisted | 🥇 Aadhya Hackathon | 🔀 Merged Pull Request | 💡 100+ LeetCode |
+| 🎯 SIH 2025 Shortlisted | 🥇 Aadhya Hackathon | 🔀 Open-Source Contributions | 💡 100+ LeetCode |
 |:---:|:---:|:---:|:---:|
-| **KisaanMithra** — selected among national submissions | **Top 5** finish | **Commune PR #431** — auth validation + tests | Problems solved · DSA practice |
+| **KisaanMithra** — selected among national submissions | **Top 5** finish | [View my contributions](#-open-source-contributions) | Problems solved · DSA practice |
 
 </div>
 
@@ -75,7 +75,7 @@ focus      : RAG Systems · Web Apps · Open Source
 - 🎓 **Final-year B.Tech CSE** student (2023–2027) at **Rajiv Gandhi University of Knowledge Technologies, RK Valley**
 - 🤖 Interned in **Agentic AI & Prompt Engineering** at **Data Valley** — few-shot prompting, prompt chaining and RAG workflows
 - 🌐 Built and deployed a **live business catalogue** for a real embroidery business with active users
-- 🔀 Open-source contributor — **merged PR in Commune**, plus open PRs in TaskFlow and 100 Days 100 Web Projects
+- 🔀 Open-source contributor — building tested features and bug fixes across open-source projects
 - 🧠 Building **RAG systems** with Sentence-Transformers, ChromaDB and Groq (LLaMA 3.1)
 - 💬 Ask me about **React.js, Node.js, Flask/FastAPI, Python, RAG, Prompt Engineering**
 - ⚡ Fun fact: I like shipping things real people actually use
@@ -146,12 +146,18 @@ focus      : RAG Systems · Web Apps · Open Source
 
 <div align="center">
 
+<!-- CONTRIBUTIONS:START -->
+
+**4 public external PRs · 3 merged**
+
 | Project | Pull Request | Status | What I Built |
 |:---:|:---:|:---:|:---|
 | **Commune** | [PR #431](https://github.com/Haseeb-MernStack/commune/pull/431) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Registration **password confirmation**, real-time validation, visibility controls and **automated tests** |
 | **TaskFlow** | [PR #119](https://github.com/KEX-03/taskflow/pull/119) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Implemented **Pomodoro Focus Timer**, cross-tab synchronization, persistent timer state, concurrency handling and **regression tests** |
 | **Fork Commit Merge** | [PR #821](https://github.com/fork-commit-merge/fork-commit-merge-web/pull/821) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white) | Implemented **Confirm Password validation**, **Clerk SDK migration** and **automated regression tests** |
 | **100 Days Web Project** | [PR #3318](https://github.com/dhairyagothi/100_days_100_web_project/pull/3318) | ![Open](https://img.shields.io/badge/Open-238636?style=flat-square&logo=github&logoColor=white) | Fixed **Digital Clock** date and time functionality |
+
+<!-- CONTRIBUTIONS:END -->
 
 </div>
 
